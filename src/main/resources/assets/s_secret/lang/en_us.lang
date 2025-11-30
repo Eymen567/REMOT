@@ -1,0 +1,13 @@
+splash_potion.effect.aa=Splash Aa
+potion.effect.aa=Aa
+item.fallen_powers.name=Vaxse's Heart
+entity.vaxse_bot.name=Vaxse Bot
+effect.aa=Aa
+tile.vaxse_block.name=Vaxse Block
+item.vaxse_ahelmet.name=Vaxse A kask
+item.vaxse_aboots.name=Vaxse A Botlar
+item.vaxse_abody.name=Vaxse A göğüslük
+itemGroup.tabthe_secret=The Secret
+item.vaxse_alegs.name=Vaxse A pantolon
+lingering_potion.effect.aa=Lingering Aa
+tipped_arrow.effect.aa=Arrow of Aa

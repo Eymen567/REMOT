@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "s_secret:blocks/vexseblock",
+    "up": "s_secret:blocks/vexseblock",
+    "north": "s_secret:blocks/vexseblock",
+    "east": "s_secret:blocks/vexseblock",
+    "south": "s_secret:blocks/vexseblock",
+    "west": "s_secret:blocks/vexseblock",
+    "particle": "s_secret:blocks/vexseblock"
+  }
+}
